@@ -36,8 +36,12 @@ Each successful January build is uploaded to the *latest* directory for that bui
 2. Open the job's promotion page (click on the star next to the job, or *Promotion Status* on the job). The URL should be something like https://ci.eclipse.org/january/job/january-2.0/6/promotion/
 3. Under the Release promotion enter the new `RNAME` and press *Approve*
 4. When the job is done, test the repository on download.eclipse.org (the next step may help)
-5. Update the `JanuaryExamples.tpd` on the same branch to point at the new Release
-6. Announce the promotion on january-dev@eclipse.org. Here is an example email:
+5. Update the `JanuaryExamples.tpd` on the same branch to point at the new Release.
+6. Tag the commit as `JANUARY_<major>_<minor>_<patch>`, where major and minor match the branch name.
+    
+    (For January 1.0.0 the release is based off commit without tpd update, but the tag includes it. Need to get it right for 2.0. It is a little chicken and egg, I can't test the tpd change until I have promoted the build and I can't promote the build until the tpd change is in.)
+
+7. Announce the promotion on january-dev@eclipse.org. Here is an example email:
 
     Subject: Eclipse January 2.0 Final posted
 
@@ -49,6 +53,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
     zipfile: http://download.eclipse.org/january/releases/2.0/repository.zip
 
     It is based on commit: 4d2d8221e1f58671ae2c5a42542c31a76de90d55
+    Which is tagged: JANUARY_2_0_0
 
     Thanks for all the good work everyone!
 
