@@ -41,7 +41,8 @@ Each successful January build is uploaded to the *latest* directory for that bui
     
     (For January 1.0.0 the release is based off commit without tpd update, but the tag includes it. Need to get it right for 2.0. It is a little chicken and egg, I can't test the tpd change until I have promoted the build and I can't promote the build until the tpd change is in.)
 
-7. Announce the promotion on january-dev@eclipse.org. Here is an example email:
+7. Update download links on Project Page: https://projects.eclipse.org/projects/science.january/downloads
+8. Announce the promotion on january-dev@eclipse.org. Here is an example email:
 
     Subject: Eclipse January 2.0 Final posted
 
