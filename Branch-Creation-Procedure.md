@@ -12,3 +12,5 @@ These are the steps that need to be done for a Release Branch creation.
     4. Edit the new job to update references to specific branch. (in info, branch specifier and anywhere else)
     5. Save and run the job.
     6. Verify that job has published latest build to documented location on download.eclipse.org
+
+4. Update `JanuaryExamples.tpd` to point at the new location on download.eclipse.org. (Note this should be further updated after RC and Releases are published so that the target platform of the branch's examples point at the appropriate build.)
