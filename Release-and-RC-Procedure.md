@@ -1,0 +1,56 @@
+Releases are made by promoting builds on https://ci.eclipse.org/january. 
+
+Each successful January build is uploaded to the *latest* directory for that build name on download.eclipse.org, this is shown by having 1 star next to the job. See individual jobs for exact locations. In addition, each build saves its build artifacts in hudson. Those build artifacts can be uploaded manually as a Release Candidate or a Release build placing the artifacts in the correct location on download.eclipse.org. When builds are promoted to RC or Release additional promotion stars are placed on the build and the build is marked as keep forever (the lock icon).
+
+## To promote a build to a Release Candidate:
+
+1. Ensure build has successfully built (i.e. Green) and that it has promoted and works in the latest directory on download.eclipse.org.
+2. Open the job's promotion page (click on the star next to the job, or *Promotion Status* on the job). The URL should be something like https://ci.eclipse.org/january/job/january-2.0/6/promotion/
+3. Under the Release Candidate promotion enter the new `RCNAME` and press *Approve*
+4. When the job is done, test the repository on download.eclipse.org (the next step may help)
+5. Update the `JanuaryExamples.tpd` on the same branch to point at the new RC
+6. Announce the promotion on january-dev@eclipse.org. Here is an example email:
+
+    Subject: Eclipse January 2.0 RC1 posted
+
+    Hi everyone
+
+    The Eclipse January 2.0.0 RC1 build is now posted:
+    http://download.eclipse.org/january/releasecandidates/2.0RC1/repository/
+
+    zipfile: http://download.eclipse.org/january/releasecandidates/2.0RC1/repository.zip
+
+    It is based on commit: 4d2d8221e1f58671ae2c5a42542c31a76de90d55
+
+    Unless someone finds something wrong, this is our last build for the
+    2.0.0 release.
+
+    Thanks for all the good work everyone!
+
+    Jonah
+
+
+## To promote a build to a Release:
+
+1. Ensure build has successfully built (i.e. Green) and that it has been promoted as an RC
+2. Open the job's promotion page (click on the star next to the job, or *Promotion Status* on the job). The URL should be something like https://ci.eclipse.org/january/job/january-2.0/6/promotion/
+3. Under the Release promotion enter the new `RNAME` and press *Approve*
+4. When the job is done, test the repository on download.eclipse.org (the next step may help)
+5. Update the `JanuaryExamples.tpd` on the same branch to point at the new Release
+6. Announce the promotion on january-dev@eclipse.org. Here is an example email:
+
+    Subject: Eclipse January 2.0 Final posted
+
+    Hi everyone
+
+    The Eclipse January 2.0.0 Final build is now posted:
+    http://download.eclipse.org/january/releases/2.0/repository/
+
+    zipfile: http://download.eclipse.org/january/releases/2.0/repository.zip
+
+    It is based on commit: 4d2d8221e1f58671ae2c5a42542c31a76de90d55
+
+    Thanks for all the good work everyone!
+
+    Jonah
+
