@@ -1,3 +1,6 @@
 Welcome to the Eclipse January wiki!
 
-[[Branch Creation Procedure]]
+* [[Branch Creation Procedure]]
+* [[Release and RC Procedure]]
+
+
