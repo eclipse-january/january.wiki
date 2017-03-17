@@ -39,7 +39,9 @@ Each successful January build is uploaded to the *latest* directory for that bui
 5. Update the `JanuaryExamples.tpd` on the same branch to point at the new Release.
 6. Tag the commit as `JANUARY_<major>_<minor>_<patch>`, where major and minor match the branch name.
     
-    (For January 1.0.0 the release is based off commit without tpd update, but the tag includes it. Need to get it right for 2.0. It is a little chicken and egg, I can't test the tpd change until I have promoted the build and I can't promote the build until the tpd change is in.)
+    (For January 1.0.0 the release is based off commit without tpd update, but the tag includes it. Need to get it right for 2.0. It is a little chicken and egg, I can't test the tpd change until I have promoted the build and I can't promote the build until the tpd change is in.
+    
+    For January 2.0.0 I set two tags, one with _EXAMPLES suffix pointing at the commit with the examples, and the JANUARY_2_0_0 tag pointing at the commit the build was actually based off of. At the moment I am not satisfied with either model. Perhaps we should have examples in its own repo????)
 
 7. Update download links on Project Page: https://projects.eclipse.org/projects/science.january/downloads
 8. Announce the promotion on january-dev@eclipse.org. Here is an example email:
@@ -49,12 +51,16 @@ Each successful January build is uploaded to the *latest* directory for that bui
     Hi everyone
 
     The Eclipse January 2.0.0 Final build is now posted:
-    http://download.eclipse.org/january/releases/2.0/repository/
+    http://download.eclipse.org/january/releases/2.0.0/repository/
 
-    zipfile: http://download.eclipse.org/january/releases/2.0/repository.zip
+    zipfile: http://download.eclipse.org/january/releases/2.0.0/repository.zip
 
     It is based on commit: 4d2d8221e1f58671ae2c5a42542c31a76de90d55
     Which is tagged: JANUARY_2_0_0
+
+    The example projects have been updated to point to the release repository in commit: 2104e591d99470f49726343358addf0638bf9977
+    Which is tagged: JANUARY_2_0_0_EXAMPLES
+    URL: https://github.com/eclipse/january/tree/JANUARY_2_0_0_EXAMPLES
 
     Thanks for all the good work everyone!
 
