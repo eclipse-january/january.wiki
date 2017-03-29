@@ -44,6 +44,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
     For January 2.0.0 I set two tags, one with _EXAMPLES suffix pointing at the commit with the examples, and the JANUARY_2_0_0 tag pointing at the commit the build was actually based off of. At the moment I am not satisfied with either model. Perhaps we should have examples in its own repo????)
 
 7. Update download links on Project Page: https://projects.eclipse.org/projects/science.january/downloads
+8. (XXX not done for 2.0.0) Add new release info on https://github.com/eclipse/january/releases
 8. Announce the promotion on january-dev@eclipse.org. Here is an example email:
 
     Subject: Eclipse January 2.0 Final posted
