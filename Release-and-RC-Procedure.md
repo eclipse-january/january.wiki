@@ -45,7 +45,8 @@ Each successful January build is uploaded to the *latest* directory for that bui
 
 7. Update download links on Project Page: https://projects.eclipse.org/projects/science.january/downloads
 8. Add new release info on https://github.com/eclipse/january/releases
-8. Announce the promotion on january-dev@eclipse.org. Here is an example email:
+9. Upload apidocs to http://www.eclipse.org/january/apidocs. XXX: Add details after done the first time.
+10. Announce the promotion on january-dev@eclipse.org. Here is an example email:
 
     Subject: Eclipse January 2.0 Final posted
 
