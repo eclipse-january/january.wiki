@@ -45,6 +45,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
 
 7. Update download links on Project Page: https://projects.eclipse.org/projects/science.january/downloads
 8. Add new release info on https://github.com/eclipse/january/releases
+9. Add description of build on CI to label version there. Open the build and press "Add description" Example URL is: https://ci.eclipse.org/january/job/january-2.0/9/editDescription
 9. Upload apidocs to http://www.eclipse.org/january/apidocs. 
    
     1. Add contents of apidocs.zip to git repo https://git.eclipse.org/c/www.eclipse.org/january.git/ in `apidocs/<version>`
