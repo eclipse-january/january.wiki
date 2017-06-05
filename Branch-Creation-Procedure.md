@@ -6,7 +6,7 @@ These are the steps that need to be done for a Release Branch creation.
 
 3. Create and run new CI job on https://ci.eclipse.org/january for the new branch.
 
-    1. Sign-in and click New Jon
+    1. Sign-in and click New Job
     2. Set job name to `january-<major>.<minor>` to match the branch
     3. Choose Copy Existing Job and select most master branch job (or job of branch you branched from).
     4. Edit the new job to update references to specific branch. (in info, branch specifier and anywhere else)
