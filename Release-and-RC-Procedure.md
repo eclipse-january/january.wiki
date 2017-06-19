@@ -43,7 +43,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
 6. Deploy the release to Maven.
     1. Update versions to non-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.3` and then do `git grep 2\\.0\\.\2` to find the places that tycho-versions does not update.
     2. Deploy to Maven Central with `mvn deploy -P sign-gpg`
-    3. Update version to next version-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.4-SNAPSHOT` and then do `git grep 2\\.0\\.\2` to find the places that tycho-versions does not update.
+    3. Update version to next version-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.4-SNAPSHOT` and then do `git grep 2\\.0\\.2` to find the places that tycho-versions does not update.
 7. Tag the commit as `JANUARY_<major>_<minor>_<patch>`, where major and minor match the branch name.
     
     (For January 1.0.0 the release is based off commit without tpd update, but the tag includes it. Need to get it right for 2.0. It is a little chicken and egg, I can't test the tpd change until I have promoted the build and I can't promote the build until the tpd change is in.
