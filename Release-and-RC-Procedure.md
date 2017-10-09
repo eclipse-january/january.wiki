@@ -13,6 +13,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
     0. Set-up and configure Maven central, see [[Maven Central Configuration]]
     1. Ensure version numbers have -SNAPSHOT in them
     2. Deploy to Maven Central with `mvn deploy -P sign-gpg`
+    3. The SNAPSHOT should now be uploaded to https://oss.sonatype.org/content/repositories/snapshots/org/eclipse/january/org.eclipse.january/
 7. Announce the promotion on january-dev@eclipse.org. Here is an example email:
 
     Subject: Eclipse January 2.0 RC1 posted
@@ -44,8 +45,14 @@ Each successful January build is uploaded to the *latest* directory for that bui
 6. Deploy the release to Maven.
     0. Set-up and configure Maven central, see [[Maven Central Configuration]]
     1. Update versions to non-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.3` and then do `git grep 2\\.0\\.2` to find the places that tycho-versions does not update.
+        * The two places that don't update properly are `category.xml` for source bundles and the reference to the target platform in the releng `pom.xml`.
     2. Deploy to Maven Central with `mvn deploy -P sign-gpg`
-    3. Update version to next version-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.4-SNAPSHOT` and then do `git grep 2\\.0\\.2` to find the places that tycho-versions does not update.
+    3. Test & Release the deployed version. See [releasing the deployment](http://central.sonatype.org/pages/releasing-the-deployment.html), summary is:
+        1. Log in to https://oss.sonatype.org/#stagingRepositories
+        2. Find repository `orgeclipsejanuary-XXXX` in the list, where XXXX is auto generated number
+        3. Examine the staging repo
+        4. If good, press Close, if there is a problem press Drop, fix the problem and redeploy.
+    4. Update version to next version-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.4-SNAPSHOT` and then do `git grep 2\\.0\\.3` to find the places that tycho-versions does not update.
 7. Tag the commit as `JANUARY_<major>_<minor>_<patch>`, where major and minor match the branch name.
     
     (For January 1.0.0 the release is based off commit without tpd update, but the tag includes it. Need to get it right for 2.0. It is a little chicken and egg, I can't test the tpd change until I have promoted the build and I can't promote the build until the tpd change is in.
