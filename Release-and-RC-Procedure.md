@@ -10,6 +10,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
 4. When the job is done, test the repository on download.eclipse.org (the next step may help)
 5. Update the `JanuaryExamples.tpd` on the same branch to point at the new RC
 6. Deploy the snapshopt to Maven.
+    0. Set-up and configure Maven central, see [[Maven Central Configuration]]
     1. Ensure version numbers have -SNAPSHOT in them
     2. Deploy to Maven Central with `mvn deploy -P sign-gpg`
 7. Announce the promotion on january-dev@eclipse.org. Here is an example email:
@@ -41,6 +42,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
 4. When the job is done, test the repository on download.eclipse.org (the next step may help)
 5. Update the `JanuaryExamples.tpd` on the same branch to point at the new Release.
 6. Deploy the release to Maven.
+    0. Set-up and configure Maven central, see [[Maven Central Configuration]]
     1. Update versions to non-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.3` and then do `git grep 2\\.0\\.2` to find the places that tycho-versions does not update.
     2. Deploy to Maven Central with `mvn deploy -P sign-gpg`
     3. Update version to next version-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.4-SNAPSHOT` and then do `git grep 2\\.0\\.2` to find the places that tycho-versions does not update.
