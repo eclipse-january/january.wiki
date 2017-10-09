@@ -16,6 +16,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
     3. The SNAPSHOT should now be uploaded to https://oss.sonatype.org/content/repositories/snapshots/org/eclipse/january/org.eclipse.january/
 7. Announce the promotion on january-dev@eclipse.org. Here is an example email:
 
+```
     Subject: Eclipse January 2.0 RC1 posted
 
     Hi everyone
@@ -33,7 +34,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
     Thanks for all the good work everyone!
 
     Jonah
-
+```
 
 ## To promote a build to a Release:
 
@@ -69,8 +70,9 @@ Each successful January build is uploaded to the *latest* directory for that bui
     2. Add contents of apidocs.zip in `apidocs/<version>`
     2. update soft link `latest` to point at `<version>`
     3. Push and test
-12. Announce the promotion on january-dev@eclipse.org. Here is an example email:
+12. Announce the promotion on january-dev@eclipse.org. Here is an example email - remember to update the versions:
 
+```
     Subject: Eclipse January 2.0 Final posted
 
     Hi everyone
@@ -83,6 +85,15 @@ Each successful January build is uploaded to the *latest* directory for that bui
     It is based on commit: 4d2d8221e1f58671ae2c5a42542c31a76de90d55
     Which is tagged: JANUARY_2_0_0
 
+    The release is also available on Maven Central, add it to your project with:
+
+      <dependency>
+        <groupId>org.eclipse.january</groupId>
+        <artifactId>org.eclipse.january</artifactId>
+        <version>2.0.0</version>
+      </dependency>
+
+
     The example projects have been updated to point to the release repository in commit: 2104e591d99470f49726343358addf0638bf9977
     Which is tagged: JANUARY_2_0_0_EXAMPLES
     URL: https://github.com/eclipse/january/tree/JANUARY_2_0_0_EXAMPLES
@@ -90,4 +101,4 @@ Each successful January build is uploaded to the *latest* directory for that bui
     Thanks for all the good work everyone!
 
     Jonah
-
+```
