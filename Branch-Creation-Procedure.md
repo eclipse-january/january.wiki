@@ -14,3 +14,9 @@ These are the steps that need to be done for a Release Branch creation.
     6. Verify that job has published latest build to documented location on download.eclipse.org
 
 4. Update `JanuaryExamples.tpd` to point at the new location on download.eclipse.org. (Note this should be further updated after RC and Releases are published so that the target platform of the branch's examples point at the appropriate build.)
+
+5. Increment the version of the master branch.
+    1. Use `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.2.0-SNAPSHOT -DupdateVersionRangeMatchingBounds=true` so that further snapshots have a suitable version number. 
+    2. grep for the old version to make sure everywhere that was supposed to got updated. The two places that don't update properly are `category.xml` for source bundles and the reference to the target platform in the releng `pom.xml`.
+    3. A suitable commit message is `[releng] set version to 2.2.0-SNAPSHOT`.
+    
