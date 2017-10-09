@@ -52,6 +52,8 @@ Each successful January build is uploaded to the *latest* directory for that bui
         2. Find repository `orgeclipsejanuary-XXXX` in the list, where XXXX is auto generated number
         3. Examine the staging repo
         4. If good, press Close, if there is a problem press Drop, fix the problem and redeploy.
+        5. The close process can take a while to run its checks, and then there is a further delay until the release ends up on maven central, and another delay after that before it is in search results.
+        6. Once ready the release will be in the [repo](http://repo1.maven.org/maven2/org/eclipse/january/org.eclipse.january/) and [search](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.eclipse.january%22%20a%3A%22org.eclipse.january%22)
     4. Update version to next version-SNAPSHOT using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=2.0.4-SNAPSHOT` and then do `git grep 2\\.0\\.3` to find the places that tycho-versions does not update.
 7. Tag the commit as `JANUARY_<major>_<minor>_<patch>`, where major and minor match the branch name.
     
