@@ -1,4 +1,4 @@
-To build & deploy January you need a `~/.m2/settings.xml` with the following contents. See [[Release-and-RC-Procedure]] for more details.
+_These settings are only applicable to the build engineer doing a Release of Eclipse January._ To deploy January to Maven Central you need a `~/.m2/settings.xml` with the following contents. See [[Release-and-RC-Procedure]] for more details.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
