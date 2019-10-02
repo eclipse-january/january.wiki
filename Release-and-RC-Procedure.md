@@ -68,7 +68,7 @@ Each successful January build is uploaded to the *latest* directory for that bui
 11. Update contents of http://www.eclipse.org/january by modifying git repo https://git.eclipse.org/c/www.eclipse.org/january.git/
     1. Update index.html to point download to release
     2. Add contents of apidocs.zip in `apidocs/<version>`
-    2. update soft link `latest` to point at `<version>`
+    2. Update version in `apidocs/index.php` to point at `<version>`
     3. Push and test
 12. Announce the promotion on january-dev@eclipse.org. Here is an example email - remember to update the versions:
 
